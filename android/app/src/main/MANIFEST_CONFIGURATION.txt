@@ -1,0 +1,9 @@
+ANDROID MANIFEST CONFIGURATION
+
+Add inside the existing <manifest> element:
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+Add to the existing <application ...> opening tag for local HTTP development:
+    android:usesCleartextTraffic="true"
+
+Do not replace your complete generated AndroidManifest.xml with this note.
